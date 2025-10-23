@@ -5,7 +5,7 @@
  */
 import static oms3.SimBuilder.instance as OMS3
 import static oms3.SimBuilder.*
-def home = oms_prj
+def home = oms_prjblogspot
 
 // start and end date of the simulation
 
@@ -29,7 +29,7 @@ resource "$oms_prj/dist"
 		components {
 			
 			// reads of the grid.nc file
-			"readNetCDF" "it.geoframe.blogpsot.netcdf.monodimensionalproblemtimedependent.ReadNetCDFHeatAdvectionDiffusionGrid1D"
+			"readNetCDF" "it.geoframe.blogspot.netcdf.monodimensionalproblemtimedependent.ReadNetCDFHeatAdvectionDiffusionGrid1D"
 			
 			// solve Richards' equation
 			"solver" "it.geoframe.blogspot.whetgeo1d.heatsolver.HeatAdevectionDiffusionSolver1DMain"
@@ -48,7 +48,7 @@ resource "$oms_prj/dist"
 			"buffer" "it.geoframe.blogspot.buffer.buffertowriter.HeatAdvectionDiffusionBuffer1D"
 			
 			// output writer in a NetCDF format
-			"writeNetCDF" "it.geoframe.blogpsot.netcdf.monodimensionalproblemtimedependent.WriteNetCDFHeatAdvectionDiffusion1D"
+			"writeNetCDF" "it.geoframe.blogspot.netcdf.monodimensionalproblemtimedependent.WriteNetCDFHeatAdvectionDiffusion1D"
 		
 		}
 		

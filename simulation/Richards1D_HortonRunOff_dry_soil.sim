@@ -1,4 +1,4 @@
-/*
+blogspot/*
  * Solver for Richards' equation 1D
  *   Numerical experiment to simulate infiltration excess (Horton runoff), dry soil.
  *   
@@ -37,7 +37,7 @@ resource "$oms_prj/dist"
 		components {
 			
 			// reads of the grid.nc file
-			"readNetCDF" "it.geoframe.blogpsot.netcdf.monodimensionalproblemtimedependent.ReadNetCDFRichardsGrid1D"
+			"readNetCDF" "it.geoframe.blogspot.netcdf.monodimensionalproblemtimedependent.ReadNetCDFRichardsGrid1D"
 			
 			// solve Richards' equation
 			"solver" "it.geoframe.blogspot.whetgeo1d.richardssolver.RichardsSolver1DMain"
@@ -51,7 +51,7 @@ resource "$oms_prj/dist"
 			"buffer" "it.geoframe.blogspot.buffer.buffertowriter.RichardsBuffer1D"
 			
 			// output writer in a NetCDF format
-			"writeNetCDF" "it.geoframe.blogpsot.netcdf.monodimensionalproblemtimedependent.WriteNetCDFRichards1DDouble"
+			"writeNetCDF" "it.geoframe.blogspot.netcdf.monodimensionalproblemtimedependent.WriteNetCDFRichards1DDouble"
 		
 		}
 		

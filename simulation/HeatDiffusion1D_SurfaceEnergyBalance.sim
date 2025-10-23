@@ -29,7 +29,7 @@ resource "$oms_prj/dist"
 		components {
 			
 			// reads of the grid.nc file
-			"readNetCDF" "it.geoframe.blogpsot.netcdf.monodimensionalproblemtimedependent.ReadNetCDFHeatDiffusionGrid1D"
+			"readNetCDF" "it.geoframe.blogspot.netcdf.monodimensionalproblemtimedependent.ReadNetCDFHeatDiffusionGrid1D"
 			
 			// solve Richards' equation
 			"solver" "it.geoframe.blogspot.whetgeo1d.heatsolver.HeatDiffusionSolverWithSurfaceEnergyBalance1DMain"
@@ -48,7 +48,7 @@ resource "$oms_prj/dist"
 			"buffer" "it.geoframe.blogspot.buffer.buffertowriter.HeatDiffusionBufferWithSurfaceEnergyBudget1D"
 			
 			// output writer in a NetCDF format
-			"writeNetCDF" "it.geoframe.blogpsot.netcdf.monodimensionalproblemtimedependent.WriteNetCDFHeatDiffusionWithSurfaceEnergyBudget1DDouble"
+			"writeNetCDF" "it.geoframe.blogspot.netcdf.monodimensionalproblemtimedependent.WriteNetCDFHeatDiffusionWithSurfaceEnergyBudget1DDouble"
 		
 		}
 		
